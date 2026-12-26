@@ -65,7 +65,6 @@ To minimize latency during inference, we eliminated intermediate disk I/O (such 
 Training data was collected manually using a sim-racing setup (force-feedback steering wheel, direct-drive wheelbase, and pedals) on the **Monza** circuit in ACC:
 * **Recorded Runs:** We recorded three datasets consisting of 1 lap, 7 laps, and 8 laps (16 laps total). Recording just the initial clean 1-lap test dataset took roughly an hour, and over 200 practice laps were driven to collect the multi-lap datasets.
 * **Video Specifications:** Screen recordings were captured at $1280 \times 720$ resolution at $30\text{ FPS}$ starting from a rolling start across the finish line, with all non-essential HUD/UI elements hidden to prevent visual distractions.
-* **Dataset Repository:** [Google Drive Link](https://drive.google.com/drive/folders/1OnmUpyRRNM-aPDnKXyWVv3K05eHI7lsd?usp=sharing)
 
 #### v. Data Preprocessing
 1. **Video Preprocessing:** Videos were downsampled to $160 \times 120$ resolution at $20\text{ FPS}$ in grayscale and normalized to reduce computational overhead.
