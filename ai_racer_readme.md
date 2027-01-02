@@ -68,8 +68,6 @@ We mainly wanted to export two types of game data: complete race logs for traini
 1. **Source:** Collected manually using a racing simulator setup (steering wheel, direct-drive wheelbase, and pedals) on the **Monza** track in ACC. Our training data consists of videos and CSV datasets across three separate recordings: 1 lap, 7 laps, and 8 laps (16 laps total). Recording just the first usable 1-lap test dataset took about 1 hour, and practicing driving the car and track to smoothly record the other two longer datasets took no fewer than 200 laps in total. Even so, the training data is definitely still insufficient, which is discussed further in the conclusion.
 2. **Video:** Captured via screen recording at $1280 \times 720$ resolution, $30\text{ FPS}$ in color, covering a full lap from a rolling start (non-zero initial speed) at the start/finish line. To simplify the video content and prevent the model from learning irrelevant elements, all hideable in-game UI elements were hidden or minimized.
 3. **Dataset:** Automatically exported per lap by *Telemetry v14.2 with JRE* after finishing each lap.
-4. **Cloud Storage Link:** Because the training video files are too large, they are hosted on Google Drive:
-   [Training Video Dataset (Google Drive)](https://drive.google.com/drive/folders/1OnmUpyRRNM-aPDnKXyWVv3K05eHI7lsd?usp=sharing)
 
 #### v. Data Preprocessing
 1. **Video Preprocessing:** Converted videos to $160 \times 120$ resolution at $20\text{ FPS}$ in grayscale and standardized them to reduce the computational load during training.
